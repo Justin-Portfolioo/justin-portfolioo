@@ -1,9 +1,4 @@
-data_dir <- paste0("C:/Users/justi/Downloads/DSS445")
-data_file <- file.path(data_dir, "titanic.csv")
-if (!file.exists(data_file)) {
-  stop("Save titanic.csv in data_dir, or edit data_dir.")
-}
-titanic <- read.csv(data_file)
+titanic <- read.csv(titanic.csv)
 
 titanic$GenderMale <- as.numeric(titanic$Sex == 'male')
 
