@@ -32,6 +32,7 @@ This project will use NHL shot data to investigate the factors that influence wh
 This project uses R and logistic regression to analyze factors associated with passenger survival aboard the Titanic. Using variables such as passenger class, gender, age, and number of siblings or spouses aboard, I developed a predictive model to estimate survival probabilities. The project also evaluates model performance using a confusion matrix, sensitivity, and specificity, and applies the model to predict survival probabilities for individual passengers.
 
 - [View Titanic Analysis](TitanicSurvival.R)
+- [View Titanic Dataset](titanic.csv)
 
 ### 4. NHL Arena Geographic Visualization
 **Tools:** R, Leaflet, Geographic Data Visualization
