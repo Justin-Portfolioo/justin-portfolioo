@@ -13,24 +13,33 @@ Through my coursework and independent projects, I have developed experience usin
 ### 1. Soccer Optimization
 **Tools:** Python, Jupyter Notebook
 
-This project explores the use of data analytics and optimization techniques in soccer. The project uses computational methods to examine soccer-related decisions and explore ways to improve performance.
+This project uses Python and mathematical optimization to determine an efficient balance between close-range and long-range shots in soccer. Using optimization algorithms, the model identifies the shot distribution that minimizes inefficiency while maintaining a fixed number of total shots.
 
 - [View Soccer Optimization Project](SoccerOptimization.ipynb)
 
-### 2. Data Analytics Midterm Project
-**Tools:** R, Statistical Analysis, Data Visualization
+### 2. NHL Expected Goals (xG) Analysis
+**Status:** In Development
 
-This project demonstrates my ability to work with data, apply analytical techniques, and communicate findings through a presentation. It includes the R code used throughout the analysis and a presentation of the results.
+**Tools:** R, Statistical Modeling, Logistic Regression, Data Visualization
+
+This project will use NHL shot data to investigate the factors that influence whether a shot results in a goal. I plan to develop an Expected Goals (xG) model that estimates the probability of a shot becoming a goal based on variables such as shot location, shot type, and game situation.
+
+[Coming Soon]
+
+### 3. Titanic Survival Prediction
+**Tools:** R, Logistic Regression, Statistical Modeling, Predictive Analytics
+
+This project uses R and logistic regression to analyze factors associated with passenger survival aboard the Titanic. Using variables such as passenger class, gender, age, and number of siblings or spouses aboard, I developed a predictive model to estimate survival probabilities. The project also evaluates model performance using a confusion matrix, sensitivity, and specificity, and applies the model to predict survival probabilities for individual passengers.
+
+- [View Titanic Analysis](TitanicProject.R)
+
+### 4. NHL Arena Geographic Visualization
+**Tools:** R, Leaflet, Geographic Data Visualization
+
+This project uses R and the Leaflet package to create interactive maps displaying the locations of three NHL arenas: the Philadelphia Flyers' Xfinity Mobile Arena, the Pittsburgh Penguins' PPG Paints Arena, and the New York Rangers' Madison Square Garden. The maps use geographic coordinates and interactive markers to identify each team's arena.
 
 - [View Project Presentation](DSS445Midterm.pptx)
 - [View R Script](Midterm.R)
-
-### 3. Titanic Survival Prediction
-**Tools:** R, Logistic Regression, Data Visualization
-
-This project uses passenger information from the Titanic dataset to investigate which factors influenced survival. A logistic regression model was developed to estimate the probability of survival based on variables such as passenger class, gender, and age.
-
-- [View Titanic Analysis](TitanicProject.R)
 
 ## Tableau Public
 
