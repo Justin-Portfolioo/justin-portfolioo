@@ -10,21 +10,22 @@ Through my coursework and independent projects, I have developed experience usin
 
 ## Projects
 
-### 1. Soccer Optimization
+### 1. NHL Expected Goals (xG) Analysis
+Tools: R, Data.table, Logistic Regression, Generalized Additive Models (GAM), ggplot2, Plotly, pROC
+
+This project develops an Expected Goals (xG) model using over 600,000 NHL shots from the 2021–2025 seasons. The goal is to estimate the probability of a shot resulting in a goal based on factors such as shot distance, shot angle, shot type, and game situation.
+
+I developed and compared four statistical models, including logistic regression and a Generalized Additive Model (GAM), evaluating their performance using ROC curves, AUC, and Brier scores. The final model was used to estimate expected goals and evaluate shooting performance.
+
+- [View NHL xG R Code](NHL_Final.R)
+- [View Project Presentation](FinalRecording.mp4)
+
+### 2. Soccer Optimization
 **Tools:** Python, Jupyter Notebook
 
 This project uses Python and mathematical optimization to determine an efficient balance between close-range and long-range shots in soccer. Using optimization algorithms, the model identifies the shot distribution that minimizes inefficiency while maintaining a fixed number of total shots.
 
 - [View Soccer Optimization Project](SoccerOptimization.ipynb)
-
-### 2. NHL Expected Goals (xG) Analysis
-**Status:** In Development
-
-**Tools:** R, Statistical Modeling, Logistic Regression, Data Visualization
-
-This project will use NHL shot data to investigate the factors that influence whether a shot results in a goal. I plan to develop an Expected Goals (xG) model that estimates the probability of a shot becoming a goal based on variables such as shot location, shot type, and game situation.
-
-[Coming Soon]
 
 ### 3. Titanic Survival Prediction
 **Tools:** R, Logistic Regression, Statistical Modeling, Predictive Analytics
@@ -41,6 +42,16 @@ This project uses R and the Leaflet package to create interactive maps displayin
 
 - [View Project Presentation](DSS445Midterm.pptx)
 - [View R Script](Midterm.R)
+
+### 5. Volleyball Object Detection (Deep Learning)
+**Tools:** Python, Google Colab, YOLOv8, Roboflow
+
+This project uses deep learning and computer vision to detect and locate volleyballs in game footage. I collected and annotated 100 volleyball images using Roboflow and trained a YOLOv8 Small object detection model using Google Colab.
+
+The model was trained for 250 epochs and evaluated using precision, recall, F1 score, and mean Average Precision (mAP). The final model achieved a maximum F1 score of 0.97 and was deployed on game footage to demonstrate real-world volleyball detection. The project also explores challenges involving motion blur, camera movement, and object occlusion.
+
+- [View Python Training Code](Volleyball_Final.ipynb)
+- [View Project Presentation](VolleyballPresentation.pptx)
 
 ## Tableau Public
 
