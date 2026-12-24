@@ -18,7 +18,7 @@ This project develops an Expected Goals (xG) model using over 600,000 NHL shots 
 I developed and compared four statistical models, including logistic regression and a Generalized Additive Model (GAM), evaluating their performance using ROC curves, AUC, and Brier scores. The final model was used to estimate expected goals and evaluate shooting performance.
 
 - [View NHL xG R Code](NHL_Final.R)
-- [View Project Presentation](FinalRecording.mp4)
+- [View Project Presentation](https://youtu.be/3TBbYjHAIIM)
 
 ### 2. Soccer Optimization
 **Tools:** Python, Jupyter Notebook
