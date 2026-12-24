@@ -51,7 +51,7 @@ This project uses deep learning and computer vision to detect and locate volleyb
 The model was trained for 250 epochs and evaluated using precision, recall, F1 score, and mean Average Precision (mAP). The final model achieved a maximum F1 score of 0.97 and was deployed on game footage to demonstrate real-world volleyball detection. The project also explores challenges involving motion blur, camera movement, and object occlusion.
 
 - [View Python Training Code](Volleyball_Final.ipynb)
-- [View Project Presentation](VolleyballPresentation.pptx)
+- [View Project Presentation](Volleyball_Presentation.pptx)
 
 ## Tableau Public
 
